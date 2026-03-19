@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "canyougrabit"
+version = "0.1.0"
+description = "Python wrapper for the canyougrab.it bulk domain availability API. Check up to 100 domains in a single API call."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.7"
+keywords = ["domain", "availability", "bulk", "whois", "dns", "api", "domain-check"]
+authors = [
+    { name = "canyougrab.it", email = "hello@canyougrab.it" },
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.7",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Internet :: Name Service (DNS)",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = [
+    "requests>=2.25.0",
+]
+
+[project.urls]
+Homepage = "https://canyougrab.it"
+Repository = "https://github.com/ericismaking/canyougrab.it"
+Documentation = "https://github.com/ericismaking/canyougrab.it/tree/main/docs"
+Issues = "https://github.com/ericismaking/canyougrab.it/issues"
