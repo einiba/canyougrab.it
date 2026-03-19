@@ -214,7 +214,3 @@ Please open an issue first if you'd like to discuss a larger change.
 ## License
 
 [MIT](LICENSE) — use it however you want.
-
----
-
-Built with the [canyougrab.it](https://canyougrab.it) domain availability API.
